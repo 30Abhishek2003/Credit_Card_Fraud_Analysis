@@ -11,6 +11,7 @@ This project investigates 1.85 million credit card transactions to answer two co
 2. What specific real-time alert triggers should be deployed to maximize fraud loss prevention while minimizing false positives?
 
 --- ---
+
 Executive Summary & Key Findings
 
 Across 1,852,394 transactions totaling $5.12M in fraudulent losses (0.52% baseline fraud rate), exploratory analysis revealed clear behavioral risk concentration:
@@ -27,22 +28,24 @@ Across 1,852,394 transactions totaling $5.12M in fraudulent losses (0.52% baseli
 	
 •  Straight-line distance between cardholder home and merchant (~76 km average) showed uniform distribution across legitimate and fraudulent transactions, proving that static distance cutoffs alone are ineffective without time and amount context.
 
+--- ---
+
 Recommended Real-Time Alert Triggers & Impact
 
 By simulating rule thresholds in Python and validating them via DAX in Power BI, a two-tier real-time trigger rulebook was designed:
 
-Rule ID	Trigger Condition	Recommended Action
 
-Trigger 1
-	Amount > $300 AND Time between 10:00 PM – 03:59 AM	Block & Require Instant OTP
-	
-Trigger 2
-	Amount > $800 (Any Time of Day)	Step-Up Push Verification
-	
-Trigger 3
-	Shopping Net / Grocery Pos OR Cardholder Age 51+	Elevated Risk Score & SMS Alert
 
-Recommended Real-Time Alert Triggers & ImpactExport to Sheets
+* Trigger 1 : Amount > $300 AND Time between 10:00 PM – 03:59 AM	
+* Recommended Action : Block & Require Instant OTP
+	
+* Trigger 2 :Amount > $800 (Any Time of Day)	
+* Recommended Action : Step-Up Push Verification
+	
+* Trigger 3: Shopping Net / Grocery Pos OR Cardholder Age 51+
+* Recommended Action : Elevated Risk Score & SMS Alert
+
+--- ---
 
 Simulated Business Impact
 
@@ -51,6 +54,8 @@ Simulated Business Impact
 •  $4.43M in direct fraud losses prevented (out of $5.12M total exposure)
 
 •  0.66% false positive rate (99.34% of legitimate customer transactions pass friction-free)
+
+--- ---
 
 Tech Stack & Methodology
 
