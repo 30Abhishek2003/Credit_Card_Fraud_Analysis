@@ -5,6 +5,8 @@ Business Problem
 
 Financial institutions face a constant trade-off in fraud prevention: overly aggressive rules block legitimate customers and cause checkout friction, while lenient rules result in heavy financial losses.
 
+--- ---
+
 This project investigates 1.85 million credit card transactions to answer two core business questions:
 
 1. Which behavioral, temporal, monetary, and geographic transaction patterns consistently signal fraudulent behavior?
@@ -36,14 +38,14 @@ By simulating rule thresholds in Python and validating them via DAX in Power BI,
 
 
 
-* Trigger 1 : Amount > $300 AND Time between 10:00 PM – 03:59 AM	
-* Recommended Action : Block & Require Instant OTP
+* Trigger 1 : Amount > $300 AND Time between 10:00 PM – 03:59 AM.	
+Recommended Action : Block & Require Instant OTP
 	
-* Trigger 2 :Amount > $800 (Any Time of Day)	
-* Recommended Action : Step-Up Push Verification
+* Trigger 2 :Amount > $800 (Any Time of Day).	
+Recommended Action : Step-Up Push Verification
 	
-* Trigger 3: Shopping Net / Grocery Pos OR Cardholder Age 51+
-* Recommended Action : Elevated Risk Score & SMS Alert
+* Trigger 3: Shopping Net / Grocery Pos OR Cardholder Age 51+.
+Recommended Action : Elevated Risk Score & SMS Alert
 
 --- ---
 
@@ -72,7 +74,7 @@ Tech Stack & Methodology
 
 Designed a 2-page decision-support report powered by custom DAX measures (Fraud Rate %, Total Fraud Loss $, Fraud Dollars Caught %, False Positive Rate %):
 
-•  Page 1 — Fraud Pattern Discovery: Features headline KPI cards, a Day of Week × Hour conditional-formatted risk heatmap, category and amount bracket breakdowns, regional US state risk mapping, and demographic slices.
+Page 1 — Fraud Pattern Discovery: Features headline KPI cards, a Day of Week × Hour conditional-formatted risk heatmap, category and amount bracket breakdowns, regional US state risk mapping, and demographic slices.
 
-•  Page 2 — Real-Time Alert Simulator: Evaluates the proposed alert rulebook, contrasting flagged vs. unflagged risk rates alongside dollar savings and customer friction metrics.
+Page 2 — Real-Time Alert Simulator: Evaluates the proposed alert rulebook, contrasting flagged vs. unflagged risk rates alongside dollar savings and customer friction metrics.
 
