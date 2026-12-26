@@ -10,6 +10,7 @@ This project investigates 1.85 million credit card transactions to answer two co
 1. Which behavioral, temporal, monetary, and geographic transaction patterns consistently signal fraudulent behavior?
 2. What specific real-time alert triggers should be deployed to maximize fraud loss prevention while minimizing false positives?
 
+--- ---
 Executive Summary & Key Findings
 
 Across 1,852,394 transactions totaling $5.12M in fraudulent losses (0.52% baseline fraud rate), exploratory analysis revealed clear behavioral risk concentration:
