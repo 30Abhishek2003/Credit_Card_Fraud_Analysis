@@ -1,19 +1,19 @@
 Credit Card Fraud Detection & Real-Time Alert System Analysis
 
 
-
-
 Business Problem
 
 Financial institutions face a constant trade-off in fraud prevention: overly aggressive rules block legitimate customers and cause checkout friction, while lenient rules result in heavy financial losses.
 
 This project investigates 1.85 million credit card transactions to answer two core business questions:
+
 1. Which behavioral, temporal, monetary, and geographic transaction patterns consistently signal fraudulent behavior?
 2. What specific real-time alert triggers should be deployed to maximize fraud loss prevention while minimizing false positives?
 
 Executive Summary & Key Findings
 
 Across 1,852,394 transactions totaling $5.12M in fraudulent losses (0.52% baseline fraud rate), exploratory analysis revealed clear behavioral risk concentration:
+
 •  Late-Night Vulnerability (10:00 PM – 03:59 AM): Fraud rates surge 5x above the baseline during overnight hours, peaking at 2.60% at 10:00 PM and 2.55% at 11:00 PM.
 
 •  High-Value & Category Concentration: Online retail (Shopping Net) and in-person grocery (Grocery Pos) experience the steepest fraud rates, especially on mid-to-high value transactions ($300+).
